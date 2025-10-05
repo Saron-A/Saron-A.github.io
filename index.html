@@ -396,6 +396,20 @@ A minimalist, responsive poetry archive showcasing my original poems. Inspired b
     card.classList.add("hidden");
     observer.observe(card);
   });
+
+  const form = document.getElementById(".contact form");
+
+const urlParams = new URLSearchParams(window.location.search);
+const successMessage = urlParams.get("success");
+//when the message hits the server successfully, the server will update the success query parameter to true else false
+
+if (successMessage === "true") {
+  alert("Message sent successfully");
+  // Optional: remove ?success=true from the URL afterward
+  window.history.replaceState({}, document.title, window.location.pathname);
+} else {
+  alert("Message not sent. Please try again.");
+}
 </script>
   </body>
 </html>

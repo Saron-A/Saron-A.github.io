@@ -21,8 +21,7 @@ app.post("/form", (req, res) => {
   const { name, email, message } = req.body;
   messages.push({ name, email, message });
   console.log(messages);
-  res.status(200).send("Message sent successfully");
-  res.redirect("/");
+  res.redirect("/?success=true");
 });
 
 app.listen(PORT, (error) => {

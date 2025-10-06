@@ -407,7 +407,7 @@ if (successMessage === "true") {
   alert("Message sent successfully");
   // Optional: remove ?success=true from the URL afterward
   window.history.replaceState({}, document.title, window.location.pathname);
-} else {
+} else if(successMessage === "false") {
   alert("Message not sent. Please try again.");
 }
 </script>
